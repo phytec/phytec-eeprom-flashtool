@@ -37,8 +37,6 @@ requests==2.33.0
     # via sphinx
 restructuredtext-lint==1.4.0
     # via phytec-eeprom-flashtool (pyproject.toml)
-smbus2==0.6.1
-    # via phytec-eeprom-flashtool (pyproject.toml)
 snowballstemmer==2.2.0
     # via sphinx
 sphinx==7.4.7

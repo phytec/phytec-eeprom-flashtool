@@ -27,7 +27,6 @@ classifiers = [
 ]
 dependencies = [
     "pyyaml",
-    "smbus2",
     "crc8",
 ]
 
